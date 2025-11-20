@@ -1,0 +1,53 @@
+<!DOCTYPE html> 
+
+<html lang="es">
+
+<html>
+
+<head>
+
+    			<meta charset="utf-8" />
+
+    			<title>Ejemplo de colores de los caracteres</title>
+
+</head>
+
+<body> 
+
+<b>
+
+<font color="red">Texto ROJO </font> <br>
+
+<font color="blue">Texto AZUL </font> <br>
+
+<font color="navy">Texto AZUL MARINO </font> <br>
+
+<font color="green">Texto VERDE </font> <br>
+
+<font color="olive">Texto OLIVA </font> <br>
+
+<font color="yellow">Texto AMARILLO </font> <br>
+
+<font color="lime">Texto LIMA </font> <br>
+
+<font color="magenta">Texto MAGENTA </font> <br>
+
+<font color="purple">Texto PURPURA </font> <br>
+
+<font color="cyan">Texto CYAN </font> <br>
+
+<font color="brown">Texto MARRON </font> <br>
+
+<font color="black">Texto NEGRO </font> <br>
+
+<font color="gray">Texto GRIS </font> <br>
+
+<font color="teal">Texto TEAL </font> <br>
+
+<font color="white">Texto BLANCO </font> <br>
+
+</b>
+
+</body>
+
+</html>
